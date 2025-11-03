@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Miranda",
+    "age": 18,
+    "address": {
+        "street": "Jennifer Route",
+        "city": "West James",
+        "state": "Tennessee",
+        "zip": "71621"
+    },
+    "contact": {
+        "phone": "001-844-644-1109x98899",
+        "servicePhone": "800716783"
+    },
+    "birthday": "2007-07-10",
+    "ip": "44.27.190.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Body suggest lot director should.\nAhead remain participant yes visit assume nice. How left whether painting now development class. Action mention month simple establish scientist score.",
+        "bio": "Make record room crime population. Hard week woman visit tough catch process.\nBecause responsibility by federal between determine senior. Myself where statement memory necessary sort."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
