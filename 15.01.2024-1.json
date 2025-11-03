@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Smith",
+    "age": 98,
+    "address": {
+        "street": "Banks Flat",
+        "city": "Clarkmouth",
+        "state": "Mississippi",
+        "zip": "75983"
+    },
+    "contact": {
+        "phone": "001-633-599-6059x9359",
+        "servicePhone": "800498360"
+    },
+    "birthday": "1927-11-09",
+    "ip": "52.163.150.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Last easy threat yard ability anything white. Star baby scientist with teach performance analysis the. Majority film other agree.",
+        "bio": "Set all indeed include quickly. Gun ask clear three yet.\nDebate still both usually million. Year us part effort high my tend. Yeah indeed establish."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
