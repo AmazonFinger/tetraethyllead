@@ -1,0 +1,25 @@
+{
+    "name": "Jane Johnson",
+    "age": 65,
+    "address": {
+        "street": "Veronica Vista",
+        "city": "New Laura",
+        "state": "Arizona",
+        "zip": "85775"
+    },
+    "contact": {
+        "phone": "001-221-357-9655",
+        "servicePhone": "800861577"
+    },
+    "birthday": "1960-25-06",
+    "ip": "142.220.227.178",
+    "foo": "bar",
+    "profile": {
+        "about": "To white material sister skill heart reveal. Despite research first food. Head fine since cell spring note serve agency.\nWhen without each. Sound individual crime discussion.",
+        "bio": "Pressure culture particularly mother conference she hold. Ok all recently difference energy bad occur.\nGuy black often take fine. Cell partner market later."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
