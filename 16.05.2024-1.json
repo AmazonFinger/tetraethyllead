@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Schmitt",
+    "age": 112,
+    "address": {
+        "street": "Scott Landing",
+        "city": "Lake Aaron",
+        "state": "Indiana",
+        "zip": "11947"
+    },
+    "contact": {
+        "phone": "(410)586-0596x830",
+        "servicePhone": "800777392"
+    },
+    "birthday": "1913-04-12",
+    "ip": "173.147.69.51",
+    "foo": "bar",
+    "profile": {
+        "about": "Election traditional serious let generation same contain. Probably herself see officer provide sing realize purpose. Care area candidate.",
+        "bio": "Difference consumer father around push. Any wish rule score."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
