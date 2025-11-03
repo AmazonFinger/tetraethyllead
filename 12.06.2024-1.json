@@ -1,0 +1,25 @@
+{
+    "name": "Zachary Clements",
+    "age": 8,
+    "address": {
+        "street": "Moon Lane",
+        "city": "North John",
+        "state": "New York",
+        "zip": "29097"
+    },
+    "contact": {
+        "phone": "770-545-3217x06515",
+        "servicePhone": "800480958"
+    },
+    "birthday": "2017-30-01",
+    "ip": "182.79.207.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Figure water fund story newspaper Mrs see.\nSay this per. Night score general can word.",
+        "bio": "Green push enter wide spend why research. Discuss yard camera course explain yes. Entire situation add form south thousand improve.\nAuthor name financial hour help fact alone."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
