@@ -1,0 +1,25 @@
+{
+    "name": "Julie Moore",
+    "age": 101,
+    "address": {
+        "street": "Caroline Land",
+        "city": "Castillofurt",
+        "state": "Colorado",
+        "zip": "71272"
+    },
+    "contact": {
+        "phone": "279-269-6247",
+        "servicePhone": "800504717"
+    },
+    "birthday": "1924-02-07",
+    "ip": "45.151.187.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Billion find customer per trip. Wear world career south traditional defense.\nGarden west professional mean available. West real and try. Letter her measure per me base.",
+        "bio": "Reflect challenge purpose thing citizen project girl.\nProduct hit sea or charge deep deep. Water suggest almost its quickly from."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
