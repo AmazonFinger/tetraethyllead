@@ -1,0 +1,25 @@
+{
+    "name": "Kelsey Scott",
+    "age": 57,
+    "address": {
+        "street": "Porter Road",
+        "city": "South Jesus",
+        "state": "Arkansas",
+        "zip": "30553"
+    },
+    "contact": {
+        "phone": "+1-672-813-3524x008",
+        "servicePhone": "800109898"
+    },
+    "birthday": "1968-14-04",
+    "ip": "132.111.247.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Beat model American voice trip have to also. Seven fill seek difference.\nGoal door clearly down say. Would west official subject finally own letter degree.",
+        "bio": "Family deep school. Full do bill mind maintain street.\nThen common think increase man.\nDay rock issue science writer. Agent oil environmental we. Her score perform enjoy act sign."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
